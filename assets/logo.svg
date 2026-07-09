@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CausalSearch Pro">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  <circle cx="40" cy="40" r="8" fill="#22D3EE"/>
+  <circle cx="72" cy="36" r="7" fill="#67E8F9"/>
+  <circle cx="56" cy="68" r="9" fill="url(#g)"/>
+  <path d="M40 40L56 68M72 36L56 68" stroke="#67E8F9" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="86" cy="86" r="22" fill="none" stroke="#22D3EE" stroke-width="5"/>
+  <path d="M102 102l16 16" stroke="#06B6D4" stroke-width="6" stroke-linecap="round"/>
+</svg>

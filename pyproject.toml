@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causalsearchpro"
+version = "0.1.0"
+description = "Ask any causal question — SLM + agents → DAG hierarchical infill → IV/DiD → cited report"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ephraim Hallford" }]
+keywords = ["causal", "search", "rag", "iv", "did", "agentic"]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+api = ["fastapi>=0.110", "uvicorn>=0.27"]
+causaliv = []  # install sibling: pip install -e ../CausalIVSuite
+all = ["causalsearchpro[dev,api]"]
+
+[project.scripts]
+causalsearchpro = "causalsearchpro.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/local/CausalSearchPro"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
